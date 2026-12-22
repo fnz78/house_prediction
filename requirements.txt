@@ -1,0 +1,13 @@
+# Core application dependencies
+streamlit>=1.50.0
+pandas>=2.2.0
+numpy>=1.26.0
+joblib>=1.4.0
+
+# Match Kaggle training version (1.6.1) on Python <= 3.13.
+# On Python 3.14+, app.py loads the artifact in read-only compatibility mode.
+scikit-learn==1.6.1; python_version < "3.14"
+scikit-learn>=1.8.0,<1.9; python_version >= "3.14"
+
+# Optional visualizations (market context charts)
+plotly>=5.24.0
